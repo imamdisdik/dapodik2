@@ -1,4 +1,4 @@
-const sheetUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTj4fNnUndL6SAiuEqUldcSe3t-rIqtWtt5vBvcPkzMYRDOAjxiLG04SyP4JKIm0HurMGpHWivo0hfj/pub?gid=1555440813&single=true&output=csvhttps://docs.google.com/spreadsheets/d/e/2PACX-1vTj4fNnUndL6SAiuEqUldcSe3t-rIqtWtt5vBvcPkzMYRDOAjxiLG04SyP4JKIm0HurMGpHWivo0hfj/pub?gid=1555440813&single=true&output=csv';
+const sheetUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTj4fNnUndL6SAiuEqUldcSe3t-rIqtWtt5vBvcPkzMYRDOAjxiLG04SyP4JKIm0HurMGpHWivo0hfj/pub?output=csv';
 const referensiUrl = 'referensi_sekolah.json';
 
 async function fetchCSV(url) {
